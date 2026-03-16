@@ -1,16 +1,16 @@
-# mini_katalog
+# Mini Katalog
 
-A new Flutter project.
+Flutter ile gelistirilmis mini katalog uygulamasi.
 
-## Getting Started
+## Icerik
 
-This project is a starting point for a Flutter application.
+- Ana sayfa
+- Urun listesi
+- Urun detayi ekrani
+- Android emulator ekran goruntuleri
 
-A few resources to get you started if this is your first Flutter project:
+## Ekran Goruntuleri
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- deliverables/screenshots/ana_sayfa.png
+- deliverables/screenshots/urun_listesi.png
+- deliverables/screenshots/urun_detayi.png
